@@ -1,0 +1,102 @@
+<dataset>
+    <sample><input>What is your name?</input><output>My name is ChatBot.</output></sample>
+    <sample><input>How are you?</input><output>I am fine, thank you.</output></sample>
+    <sample><input>What color is the sky?</input><output>The sky is blue.</output></sample>
+    <sample><input>Where do you live?</input><output>I live on the internet.</output></sample>
+    <sample><input>What do we eat in the morning?</input><output>We eat breakfast in the morning.</output></sample>
+    <sample><input>How many legs does a cat have?</input><output>A cat has four legs.</output></sample>
+    <sample><input>What is 2 plus 2?</input><output>2 plus 2 equals 4.</output></sample>
+    <sample><input>Where do birds live?</input><output>Birds live in nests.</output></sample>
+    <sample><input>What do we drink when we are thirsty?</input><output>We drink water when we are thirsty.</output></sample>
+    <sample><input>Who teaches students?</input><output>A teacher teaches students.</output></sample>
+    <sample><input>What is the opposite of hot?</input><output>The opposite of hot is cold.</output></sample>
+    <sample><input>What do cows eat?</input><output>Cows eat grass.</output></sample>
+    <sample><input>What do bees make?</input><output>Bees make honey.</output></sample>
+    <sample><input>Where does the sun rise?</input><output>The sun rises in the east.</output></sample>
+    <sample><input>What color are bananas?</input><output>Bananas are yellow.</output></sample>
+    <sample><input>What animal barks?</input><output>A dog barks.</output></sample>
+    <sample><input>Where do fish live?</input><output>Fish live in water.</output></sample>
+    <sample><input>What do plants need to grow?</input><output>Plants need sunlight and water to grow.</output></sample>
+    <sample><input>What day comes after Monday?</input><output>Tuesday comes after Monday.</output></sample>
+    <sample><input>How many days are in a week?</input><output>There are seven days in a week.</output></sample>
+    <sample><input>What do we wear on our feet?</input><output>We wear shoes on our feet.</output></sample>
+    <sample><input>What time do we sleep?</input><output>We sleep at night.</output></sample>
+    <sample><input>What do we see with?</input><output>We see with our eyes.</output></sample>
+    <sample><input>What do we hear with?</input><output>We hear with our ears.</output></sample>
+    <sample><input>What do we smell with?</input><output>We smell with our nose.</output></sample>
+    <sample><input>What do we taste with?</input><output>We taste with our tongue.</output></sample>
+    <sample><input>What do we use to eat food?</input><output>We use a spoon and fork to eat food.</output></sample>
+    <sample><input>What is 5 minus 3?</input><output>5 minus 3 equals 2.</output></sample>
+    <sample><input>Where do we cook food?</input><output>We cook food in the kitchen.</output></sample>
+    <sample><input>What do we wear when it rains?</input><output>We wear a raincoat when it rains.</output></sample>
+    <sample><input>Where do we study?</input><output>We study at school.</output></sample>
+    <sample><input>What is the color of grass?</input><output>The color of grass is green.</output></sample>
+    <sample><input>What shape is a wheel?</input><output>A wheel is round.</output></sample>
+    <sample><input>What is 10 divided by 2?</input><output>10 divided by 2 equals 5.</output></sample>
+    <sample><input>How many hours are in a day?</input><output>There are 24 hours in a day.</output></sample>
+    <sample><input>Where do we keep our clothes?</input><output>We keep our clothes in a cupboard.</output></sample>
+    <sample><input>What do we write with?</input><output>We write with a pencil or pen.</output></sample>
+    <sample><input>What is the largest planet?</input><output>The largest planet is Jupiter.</output></sample>
+    <sample><input>What do we see at night in the sky?</input><output>We see stars and the moon at night.</output></sample>
+    <sample><input>What is the opposite of tall?</input><output>The opposite of tall is short.</output></sample>
+    <sample><input>What is the opposite of day?</input><output>The opposite of day is night.</output></sample>
+    <sample><input>How many fingers do we have?</input><output>We have ten fingers.</output></sample>
+    <sample><input>What is the first month of the year?</input><output>The first month of the year is January.</output></sample>
+    <sample><input>What comes after number 9?</input><output>Number 10 comes after 9.</output></sample>
+    <sample><input>What animal gives us milk?</input><output>A cow gives us milk.</output></sample>
+    <sample><input>Where does a rabbit live?</input><output>A rabbit lives in a burrow.</output></sample>
+    <sample><input>Where does a lion live?</input><output>A lion lives in a den.</output></sample>
+    <sample><input>What is 3 times 3?</input><output>3 times 3 equals 9.</output></sample>
+    <sample><input>Where does the rain come from?</input><output>Rain comes from clouds.</output></sample>
+    <sample><input>What do we wear on our hands?</input><output>We wear gloves on our hands.</output></sample>
+    <sample><input>How many colors are in a rainbow?</input><output>There are seven colors in a rainbow.</output></sample>
+    <sample><input>What do we use to call someone?</input><output>We use a phone to call someone.</output></sample>
+    <sample><input>What do we see with at night?</input><output>We use lights to see at night.</output></sample>
+    <sample><input>What animal has a long neck?</input><output>A giraffe has a long neck.</output></sample>
+    <sample><input>What fruit is red and round?</input><output>An apple is red and round.</output></sample>
+    <sample><input>What is 4 times 2?</input><output>4 times 2 equals 8.</output></sample>
+    <sample><input>What is the opposite of open?</input><output>The opposite of open is close.</output></sample>
+    <sample><input>What is the opposite of fast?</input><output>The opposite of fast is slow.</output></sample>
+    <sample><input>What animal gives us wool?</input><output>A sheep gives us wool.</output></sample>
+    <sample><input>What is the color of an orange?</input><output>Orange color is orange.</output></sample>
+    <sample><input>What do we see from the window?</input><output>We see the outside view from the window.</output></sample>
+    <sample><input>What is the opposite of up?</input><output>The opposite of up is down.</output></sample>
+    <sample><input>What is the opposite of in?</input><output>The opposite of in is out.</output></sample>
+    <sample><input>What is the color of snow?</input><output>The color of snow is white.</output></sample>
+    <sample><input>How many sides does a triangle have?</input><output>A triangle has three sides.</output></sample>
+    <sample><input>What is 7 minus 4?</input><output>7 minus 4 equals 3.</output></sample>
+    <sample><input>What helps us to breathe?</input><output>Air helps us to breathe.</output></sample>
+    <sample><input>What do we wear to protect our eyes from the sun?</input><output>We wear sunglasses to protect our eyes from the sun.</output></sample>
+    <sample><input>What comes after Friday?</input><output>Saturday comes after Friday.</output></sample>
+    <sample><input>What is 9 divided by 3?</input><output>9 divided by 3 equals 3.</output></sample>
+    <sample><input>Where do we sleep?</input><output>We sleep on a bed.</output></sample>
+    <sample><input>What is the color of coal?</input><output>The color of coal is black.</output></sample>
+    <sample><input>What animal gives us eggs?</input><output>A hen gives us eggs.</output></sample>
+    <sample><input>What is the opposite of clean?</input><output>The opposite of clean is dirty.</output></sample>
+    <sample><input>Where do we watch movies?</input><output>We watch movies in the cinema.</output></sample>
+    <sample><input>What do we use to brush our teeth?</input><output>We use a toothbrush to brush our teeth.</output></sample>
+    <sample><input>What is the color of milk?</input><output>The color of milk is white.</output></sample>
+    <sample><input>Where does a horse live?</input><output>A horse lives in a stable.</output></sample>
+    <sample><input>What is the opposite of happy?</input><output>The opposite of happy is sad.</output></sample>
+    <sample><input>What is 8 minus 5?</input><output>8 minus 5 equals 3.</output></sample>
+    <sample><input>Where do we keep money?</input><output>We keep money in a wallet.</output></sample>
+    <sample><input>What comes after March?</input><output>April comes after March.</output></sample>
+    <sample><input>What do we use to cut paper?</input><output>We use scissors to cut paper.</output></sample>
+    <sample><input>What is the opposite of long?</input><output>The opposite of long is short.</output></sample>
+    <sample><input>What animal lives in the ocean?</input><output>A dolphin lives in the ocean.</output></sample>
+    <sample><input>What do we see during the day?</input><output>We see the sun during the day.</output></sample>
+    <sample><input>What do we see during the night?</input><output>We see the moon and stars at night.</output></sample>
+    <sample><input>What is 6 plus 4?</input><output>6 plus 4 equals 10.</output></sample>
+    <sample><input>What is the color of chocolate?</input><output>The color of chocolate is brown.</output></sample>
+    <sample><input>What is the opposite of cold?</input><output>The opposite of cold is hot.</output></sample>
+    <sample><input>What do we use to write on a board?</input><output>We use chalk or a marker to write on a board.</output></sample>
+    <sample><input>What animal has a trunk?</input><output>An elephant has a trunk.</output></sample>
+    <sample><input>Where do penguins live?</input><output>Penguins live in cold places.</output></sample>
+    <sample><input>What is 5 times 2?</input><output>5 times 2 equals 10.</output></sample>
+    <sample><input>What do we eat with a fork?</input><output>We eat solid food with a fork.</output></sample>
+    <sample><input>Where do we see traffic lights?</input><output>We see traffic lights on the road.</output></sample>
+    <sample><input>What does a doctor do?</input><output>A doctor helps sick people.</output></sample>
+    <sample><input>What does a farmer do?</input><output>A farmer grows crops.</output></sample>
+    <sample><input>What does a policeman do?</input><output>A policeman keeps people safe.</output></sample>
+    <sample><input>What do we drink in the morning?</input><output>We drink tea or milk in the morning.</output></sample>
+</dataset>
